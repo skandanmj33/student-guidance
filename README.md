@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Student Guidance Platform
 
-## Getting Started
+A web application designed to help students discover the right entrance exams and career paths based on their interests and strengths. It features a personalized career quiz, exam browsing, and detailed information about each exam.
 
-First, run the development server:
+## Tech Stack
+* **Frontend:** Next.js, React, CSS Modules
+* **Backend:** Next.js API Routes, Node.js
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Project Architecture
+The project is strictly structured into three layers to ensure a clean separation of concerns:
+* **`src/frontend`**: React components and UI logic.
+* **`src/backend`**: Services and business logic for handling data requests.
+* **`src/database`**: Data storage and retrieval methods.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Prerequisites
+Before you begin, ensure you have the following installed on your machine:
+* [Node.js](https://nodejs.org/) (Version 18 or higher recommended)
+* [npm](https://www.npmjs.com/) (usually comes with Node.js)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Setup and Installation
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Follow these steps to get the project running on your local machine:
 
-## Learn More
+1. **Navigate to the project directory** (if you aren't already there):
+   ```bash
+   cd student-guidance
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. **Install the dependencies**:
+   Run the following command to download all required packages:
+   ```bash
+   npm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. **Start the development server**:
+   Run this command to start the application locally:
+   ```bash
+   npm run dev
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. **Open the application**:
+   Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## Deploy on Vercel
+## Available Scripts
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+In the project directory, you can run:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* `npm run dev`: Starts the development server.
+* `npm run build`: Builds the app for production.
+* `npm run start`: Runs the built app in production mode.
+* `npm run lint`: Runs the linter to catch potential code issues.
